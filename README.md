@@ -25,6 +25,7 @@ All activities strictly adhere to global industry standards: **MITRE ATT&CK Ente
 
 ```text
 cybersecurity-portfolio/
+├── .github/workflows/daily-cti-sync.yml      # Automated Daily CTI & Threat Pulse GitHub Action
 ├── .gitignore
 ├── README.md
 ├── cybersecurity-banner.svg
@@ -38,6 +39,10 @@ cybersecurity-portfolio/
 │   └── labs/                                 # RBAC entitlement matrix lab
 └── SOC/                                      # Security Operations Center, SIEM/XDR & CTI
     ├── README.md
+    ├── telemetry/                            # Live CTI pulse, CISA KEV tracker & automated metrics
+    │   ├── README.md
+    │   ├── sync_threat_pulse.py
+    │   └── daily-threat-pulse.json
     ├── threat-modeling-risk-assessment-saas/ # STRIDE Threat Modeling & SaaS Risk Register
     │   ├── README.md
     │   ├── DFD.png                           # High-res OWASP Level-1 Data Flow Diagram

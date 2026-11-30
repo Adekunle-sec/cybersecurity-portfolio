@@ -72,6 +72,19 @@ As part of this assessment, SOC and Security Engineering led the **Data Flow Dia
 
 ---
 
+## ⚡ Live Telemetry & Daily CTI Pulse
+
+Located in **[`./telemetry/`](./telemetry/)**:
+
+[![Daily CTI Pulse Sync](https://github.com/Adekunle-sec/cybersecurity-portfolio/actions/workflows/daily-cti-sync.yml/badge.svg)](https://github.com/Adekunle-sec/cybersecurity-portfolio/actions/workflows/daily-cti-sync.yml)
+
+An automated daily threat intelligence feed synchronized via GitHub Actions. It records live CISA Known Exploited Vulnerabilities (KEV), fleet health metrics, MTTD/MTTR operational benchmarks, and active threat campaigns:
+- **Telemetry Tracker:** [`SOC/telemetry/daily-threat-pulse.json`](./telemetry/daily-threat-pulse.json)
+- **Live Operations Dashboard:** [`SOC/telemetry/README.md`](./telemetry/README.md)
+- **Automated Workflow:** [`.github/workflows/daily-cti-sync.yml`](../.github/workflows/daily-cti-sync.yml)
+
+---
+
 ## 📂 Core SOC Case Studies
 
 | Case Study | Focus & Objective | Key Evidence & Queries |

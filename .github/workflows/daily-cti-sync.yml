@@ -1,0 +1,39 @@
+name: Daily CTI Pulse Sync
+
+on:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-cti-pulse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Update Threat Intelligence Pulse
+        run: |
+          python SOC/telemetry/sync_threat_pulse.py
+
+      - name: Commit and Push Daily Telemetry
+        run: |
+          git config user.name "Adekunle Olanrewaju"
+          git config user.email "tayour.ola@gmail.com"
+          git add SOC/telemetry/
+          if git diff --staged --quiet; then
+            echo "No changes detected today."
+          else
+            git commit -m "chore(cti): sync daily threat intelligence pulse and metrics [$(date +'%Y-%m-%d')]"
+            git push origin main
+          fi
