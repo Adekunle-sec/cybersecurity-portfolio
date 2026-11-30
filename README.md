@@ -269,7 +269,27 @@ Every case study in this repository adheres to strict international engineering 
 
 ---
 
-## 🎓 Certifications & Professional Development
+## 🎓 Education & Certifications
+
+### 🏛️ Academic Education
+* **Bachelor of Science (B.Sc.) in Computer Science** — *Completed*
+* **National Diploma (ND) in Computer Engineering** — *Completed*
+
+### 📜 Professional Industry Certifications
+* **CompTIA Security+ (SY0-701)** — `In View / Candidate`  
+  *Core security operations, threat vectors, enterprise network architecture, cryptographic controls, risk mitigation, and incident response.*
+* **CompTIA Network+ (N10-008/009)** — `In View / Candidate`  
+  *Enterprise networking concepts, OSI & TCP/IP stack, routing & switching, subnetting, network security, and infrastructure troubleshooting.*
+* **Microsoft Certified: Security Operations Analyst Associate (SC-200)** — `In View / Prepared`  
+  *Threat mitigation using Microsoft Defender XDR, Microsoft Sentinel SIEM/SOAR incident management, and advanced KQL threat hunting.*
+* **Microsoft Certified: Identity and Access Administrator Associate (SC-300)** — `In View / Prepared`  
+  *Microsoft Entra ID administration, Conditional Access, SAML 2.0 / OIDC federation, PIM/PAM, and Identity Governance.*
+* **Qualys Certified Specialist: Vulnerability Management** — `In View / Candidate`  
+  *Asset discovery, vulnerability prioritization, remediation lifecycle tracking, and continuous compliance monitoring.*
+
+---
+
+## 🚀 Professional Development
 
 ### Industry Framework Alignment:
 - **MITRE ATT&CK Enterprise Matrix v14**: Threat mapping, technique coverage, and detection logic.
