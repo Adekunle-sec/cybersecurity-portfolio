@@ -34,40 +34,25 @@ As Lead GRC Analyst, I performed an end-to-end third-party vendor due diligence 
 
 ---
 
-## 📅 7-Day Progressive Rollout Schedule
+## 🏢 1. Business Context & Organizational Scope
 
-This project is actively delivered across a structured 7-day operational progression. Each milestone publishes auditable workpapers, risk registers, and contractual governance artifacts:
-
-| Day | Milestone / Phase | Operational Focus & Evidence Artifacts | Status |
-| :---: | :--- | :--- | :---: |
-| **Day 1** | **Vendor Intake, Scoping & Inherent Risk** | Business intake context, vendor profile, 5-dimensional inherent risk classification, and data tiering. | 🟢 **Published** |
-| **Day 2** | **Security Evidence Due Diligence** | Verification audit of SOC 2 Type II, ISO 27001:2022 certificate validity, independent pentest findings, and carve-outs. | 📅 *Day 2 Cadence* |
-| **Day 3** | **Security Control Assessment & Mapping** | Assessment across 18 control domains cross-mapped to ISO/IEC 27001:2022 Annex A and NIST CSF Supply Chain (GV.SC). | 📅 *Day 3 Cadence* |
-| **Day 4** | **Third-Party Risk Register (5×5 Matrix)** | Quantitative inherent vs. residual scoring calculating business impact, likelihood, and compensating controls. | 📅 *Day 4 Cadence* |
-| **Day 5** | **Risk Treatment Plan & Contractual Riders** | Pre-onboarding blockers, Data Processing Agreement (DPA) amendments, BAA mandates, and SLA availability guarantees. | 📅 *Day 5 Cadence* |
-| **Day 6** | **Cross-Pillar Technical Integration** | **IAM:** Vendor identity lifecycle, Entra ID B2B guests, and PAM.<br>**SOC:** Vendor API telemetry ingestion & supply chain alerts. | 📅 *Day 6 Cadence* |
-| **Day 7** | **Executive Report & Management Memo** | Final Vendor Security Assessment Report and Management Conditional Approval Memo submitted to the executive board. | 📅 *Day 7 Cadence* |
-
----
-
-## 🏢 Day 1 Deep-Dive: Vendor Intake & Inherent Risk Scoping
-
-### 1. Business Context & Organizational Scope
 - **Assessing Entity:** Halisans Technologies (GRC & Cybersecurity Team)
-- **Vendor Legal Name:** CloudVault Solutions Ltd. (United Kingdom)
+- **Vendor Legal Name:** CloudVault Solutions Ltd. (Company registered in the United Kingdom)
 - **Target Service:** CloudVault Document Workspace (Enterprise Multi-Tenant SaaS)
 - **Internal Business Sponsor:** Director of Clinical & Enterprise Operations
 - **Target Population:** Initial deployment supporting 35 staff, clinical coordinators, and mentors
-- **Contract Commitment:** \$85,000 / year (Enterprise Premium Plan, 1-Year MSA with DPA & HIPAA BAA)
+- **Contract Commitment:** \$85,000 / year (Enterprise Premium Plan, 1-Year Master Services Agreement with executed DPA and HIPAA BAA)
 
-### 2. Asset & Data Exposure Profile
+### Asset & Data Exposure Profile
 The proposed deployment involves uploading and processing high-sensitivity enterprise data:
 - **Protected Health Information (PHI / ePHI):** Patient medical notes, care coordination handoffs, and healthcare claims documentation (triggers **HIPAA / HITECH** compliance and statutory Business Associate Agreement requirements).
 - **Personally Identifiable Information (PII):** Employee HR records, national identification numbers, banking details, and contractor files (triggers **UK/EU GDPR** and **NDPA** obligations).
 - **Corporate Intellectual Property:** Proprietary business procedures, client SLAs, and strategic partnership agreements.
 - **Criticality Classification:** **Tier 1 – Critical Risk** (due to regulatory impact, non-public multi-tenant cloud storage, and operational reliance).
 
-### 3. Inherent Risk Evaluation (5-Factor Assessment)
+---
+
+## ⚖️ 2. Inherent Risk Evaluation (5-Factor Assessment)
 
 | Inherent Risk Dimension | Evaluated Criteria | Inherent Rating | Risk Rationale |
 | :--- | :--- | :---: | :--- |
@@ -76,6 +61,71 @@ The proposed deployment involves uploading and processing high-sensitivity enter
 | **Operational Availability** | Would a vendor outage disrupt core business operations? | **High (4/5)** | Clinical care workflows, patient intake handoffs, and enterprise document retrieval depend directly on workspace uptime. |
 | **Regulatory & Legal** | Are there statutory compliance or breach notification mandates? | **Critical (5/5)** | Triggers statutory HIPAA, UK GDPR, and NDPA obligations; unauthorized exposure creates catastrophic civil liability. |
 | **Vendor Concentration** | How easily can the organization replace this vendor? | **Moderate (3/5)** | Document extraction and migration to an alternate provider is feasible within 30–60 days, avoiding complete vendor lock-in. |
+
+---
+
+## 🔍 3. Security Evidence Due Diligence & Audit Findings
+
+The GRC team audited six primary evidence artifacts provided by the vendor, distinguishing verified testing, self-attestations, and critical evidence gaps:
+
+1. **SOC 2 Type II Report (`CV-SOC2-2025-04`):**
+   - *Scope:* Evaluated Security, Availability, and Confidentiality trust services criteria.
+   - *Key Finding & Carve-Out:* Primary cloud infrastructure hosting is carved out under the carve-out method without an attached sub-service organization SOC 2 report.
+   - *CUEC Requirements:* Customer Complementary User Entity Controls mandate customer-side SAML 2.0 SSO enforcement, periodic access reviews, and audit log monitoring.
+2. **ISO/IEC 27001:2022 Certification (`CV-ISMS-2024-117`):**
+   - *Verification:* Valid UKAS-accredited certification covering CloudVault core software development and platform operations.
+   - *Condition:* Verified Statement of Applicability (SoA v3.1) includes controls for cloud services (A.5.23) and supplier relationships (A.5.19–A.5.21).
+3. **Independent Penetration Testing Summary:**
+   - *Testing Scope:* Web application and external API endpoints.
+   - *Findings:* 1 High finding (session fixation on legacy endpoint) and 2 Medium findings (missing security response headers). Remediation was verified via clean re-scan letter.
+4. **Business Continuity & Disaster Recovery (BCP/DR) Plan:**
+   - *Recovery Metrics:* Recovery Point Objective (RPO) $\le 4$ hours; Recovery Time Objective (RTO) $\le 8$ hours.
+   - *Annual Testing:* Last failover test executed successfully in Q3 2025.
+5. **Data Protection Agreement (DPA) & Statutory Requirements:**
+   - Evaluated cross-border data transfer mechanisms, subprocessor notification clauses (mandating 30 days prior written notice), and 72-hour security incident notification commitments.
+
+---
+
+## 📊 4. 18-Domain Security Control Assessment & Cross-Mapping
+
+The assessment audited 18 control domains against **ISO/IEC 27001:2022 Annex A** and **NIST Cybersecurity Framework (CSF 2.0 GV.SC)**:
+
+| Control Domain | Evaluated Standard | Assessment Disposition | Required Remediation / Compensating Control |
+| :--- | :--- | :---: | :--- |
+| **Data Encryption at Rest** | ISO 27001 A.8.24 / NIST SC-28 | **Verified (Compliant)** | AES-256 encryption across all storage volumes; AWS KMS customer-managed keys (CMK). |
+| **Data Encryption in Transit** | ISO 27001 A.8.24 / NIST SC-8 | **Verified (Compliant)** | TLS 1.3 enforced; TLS 1.0/1.1 disabled across public API gateway and customer portal. |
+| **Identity & Authentication** | ISO 27001 A.8.5 / NIST IA-2 | **Conditional** | SAML 2.0 SSO mandated (Enterprise plan); local vendor credential login disabled. |
+| **Privileged Access Control** | ISO 27001 A.8.2 / NIST AC-6 | **Conditional** | Vendor personnel access requires Just-In-Time (JIT) elevation and ticketed approval. |
+| **Logging & Monitoring** | ISO 27001 A.8.15 / NIST AU-2 | **Conditional** | Real-time SIEM log streaming into Halisans Microsoft Sentinel via REST API. |
+| **Subprocessor Governance** | ISO 27001 A.5.21 / NIST GV.SC | **Evidence Gap (Blocker)** | Vendor must provide full subprocessor register and hosting provider SOC 2 Type II report. |
+| **Incident Response & Breach** | ISO 27001 A.5.24 / NIST RS.CO | **Verified (Compliant)** | 72-hour formal notification commitment for confirmed security incidents. |
+
+---
+
+## 📈 5. Quantitative 5×5 Third-Party Risk Register
+
+Risks were quantitatively scored across Inherent Likelihood ($1\text{–}5$) and Impact ($1\text{–}5$) to calculate Inherent Risk ($L \times I$). Compensating controls and contractual riders reduced residual exposure:
+
+| Risk ID | Identified Risk Scenario | Inherent Risk | Applied Compensating Controls | Residual Risk | Risk Owner |
+| :---: | :--- | :---: | :--- | :---: | :---: |
+| **R-01** | Multi-tenant cross-tenant data leakage | **High (20)** | Logical container isolation, tenant ID scoping, and independent pentest verification. | **Low (4)** | Security Architect |
+| **R-02** | Unverified hosting provider infrastructure | **High (20)** | Contractual requirement to submit hosting provider SOC 2 Type II report prior to go-live. | **Medium (8)** | Lead GRC Analyst |
+| **R-03** | Credential stuffing targeting vendor accounts | **High (16)** | Enterprise SAML 2.0 SSO integration; Halisans Entra ID Conditional Access with FIDO2 MFA. | **Low (4)** | Lead IAM Analyst |
+| **R-04** | Vendor administrative account compromise | **High (16)** | Contractual JIT access controls, mandatory MFA for vendor admins, and tamper-proof audit trails. | **Low (4)** | Lead IAM Analyst |
+| **R-05** | Bulk document exfiltration | **High (15)** | Microsoft Defender for Cloud Apps anomaly alerts; mass download rate-limiting policies. | **Low (5)** | SOC Lead |
+| **R-06** | Subprocessor unauthorized data transfer | **High (15)** | DPA contractual rider restricting subprocessor additions and enforcing 30-day objection rights. | **Low (6)** | Legal / GRC Lead |
+
+---
+
+## 📝 6. Executive Recommendation & Management Approval
+
+**Final Disposition:** **CONDITIONAL APPROVAL**
+
+The GRC team recommended conditional onboarding approval to executive management. Contract signature and production data migration are held subject to satisfying four mandatory pre-onboarding blockers:
+1. **Hosting Provider SOC 2 Type II Report:** CloudVault must provide the SOC 2 Type II report for its primary cloud hosting infrastructure provider.
+2. **Executed HIPAA BAA & DPA Riders:** Both parties must execute the HIPAA Business Associate Agreement and Data Protection Agreement with 72-hour breach notification guarantees.
+3. **Enterprise SAML 2.0 SSO Activation:** Halisans Entra ID SAML SSO must be configured and validated before user account provisioning.
+4. **Third-Party Document Conversion Disablement:** The unverified third-party document conversion feature must be disabled across Halisans' tenant.
 
 ---
 

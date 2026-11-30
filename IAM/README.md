@@ -72,13 +72,24 @@ As part of the [Student Login Portal Threat Modeling & Risk Assessment](../SOC/a
 
 ---
 
-## 🤝 Cross-Functional Governance: Third-Party Risk Management (TPRM) Access Controls
+## 🏢 Flagship Architectural Contribution: Third-Party Risk Management (TPRM) Identity Governance
 
-As part of the [Third-Party Risk Management (TPRM) Assessment for CloudVault](../GRC/third-party-risk-management-tprm/), IAM engineered the **Vendor Identity Lifecycle & External Trust Perimeters**:
-- **SAML 2.0 Identity Federation:** Mandated Enterprise SSO integration linking CloudVault to corporate Entra ID, ensuring corporate credential custody and disabling local vendor password storage.
-- **Entra ID B2B Guest Lifecycle:** Enforced strict time-bound contractor guest accounts with automated 90-day access expiration and immediate offboarding deprovisioning.
-- **Conditional Access & Phishing-Resistant MFA:** Configured Conditional Access Policies requiring FIDO2 / WebAuthn MFA and compliant managed devices for all third-party administrative sessions.
-- **Quarterly Vendor Entitlement Reviews:** Aligned external access reviews to **ISO/IEC 27001:2022 Controls A.5.19 (Information Security in Supplier Relationships) & A.5.21 (Managing ICT Supply Chain)**.
+Located in **[`../GRC/third-party-risk-management-tprm/`](../GRC/third-party-risk-management-tprm/)**:
+
+As part of the enterprise **Third-Party Risk Management (TPRM) Assessment for CloudVault**, IAM engineered the **Vendor Identity Lifecycle, External Trust Perimeters, and Access Control Governance**:
+
+### Key IAM Engineering Contributions:
+- **SAML 2.0 Identity Federation:** Mandated Enterprise SSO integration linking CloudVault to corporate Microsoft Entra ID. This guarantees complete corporate credential custody, prevents shadow IT user accounts, and enforces centralized session invalidation.
+- **Entra ID B2B Guest Lifecycle:** Enforced strict time-bound contractor and vendor guest accounts with automated 90-day access expiration and same-day offboarding deprovisioning workflows.
+- **Conditional Access & Phishing-Resistant MFA:** Configured Conditional Access Policies requiring FIDO2 / WebAuthn hardware tokens and compliant Intune-managed devices for all third-party administrative sessions.
+- **Quarterly Vendor Entitlement Reviews:** Aligned external contractor access reviews to **ISO/IEC 27001:2022 Controls A.5.19 (Supplier Relationships) & A.5.21 (ICT Supply Chain)** to eliminate permission bloat and enforce Separation of Duties (SoD).
+
+| IAM / TPRM Deliverable | Focus & Scope | Direct Link |
+| :--- | :--- | :--- |
+| **Vendor Onboarding Identity Profile** | User access tiering, SAML 2.0 SSO configuration, and authentication risk scoring. | [View Workpaper (`01 Vendor Onboarding Assessment.xlsm`)](../GRC/third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
+| **Security Control Assessment (IAM)** | Verification of access controls across ISO 27001 A.8.2, A.8.5, and NIST IA-2. | [View Workpaper (`03 Security Control Assessment.xlsx`)](../GRC/third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
+| **Third-Party Risk Register (Access Risks)** | 5×5 quantitative scoring for credential stuffing (R-03) and vendor admin compromise (R-04). | [View Register (`04 Third Party Risk Register.xlsm`)](../GRC/third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
+| **Management Approval Memo (Access Gates)** | Pre-onboarding mandatory conditions requiring SSO validation before production migration. | [View Memo (`07 Management Approval Memo.docx`)](../GRC/third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
 
 👉 **[Explore Full TPRM Assessment Module in GRC →](../GRC/third-party-risk-management-tprm/)**
 

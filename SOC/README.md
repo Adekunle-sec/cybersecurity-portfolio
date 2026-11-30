@@ -85,13 +85,31 @@ An automated daily threat intelligence feed synchronized via GitHub Actions. It 
 
 ---
 
-## 🔗 Supply Chain Telemetry: Third-Party Risk Management (TPRM) Integration
+## 🏢 Flagship Architectural Contribution: Third-Party Risk Management (TPRM) Supply Chain Telemetry
 
-As part of the enterprise [Third-Party Risk Management (TPRM) Assessment for CloudVault](../GRC/third-party-risk-management-tprm/), the SOC engineered continuous vendor telemetry monitoring and supply chain alerting:
-- **API Audit Log Telemetry:** Configured Microsoft Sentinel Data Connectors to ingest CloudVault REST API audit logs, tracking administrative privilege escalation and bulk document exports.
-- **Anomalous Sign-In & Exfiltration Detection:** Deployed KQL hunting rules correlating third-party SaaS session authentications against Defender for Cloud Apps:
-  `CloudAppEvents | where Application == "CloudVault" and ActionType in ("MassDownload", "SharingPolicyChanged")`
-- **Supply Chain Incident Playbooks:** Designed automated Azure Logic App containment playbooks to revoke OAuth vendor grant tokens and isolate compromised vendor integrations immediately upon alert generation.
+Located in **[`../GRC/third-party-risk-management-tprm/`](../GRC/third-party-risk-management-tprm/)**:
+
+As part of the enterprise **Third-Party Risk Management (TPRM) Assessment for CloudVault**, the SOC engineered continuous vendor telemetry ingestion, threat hunting, and supply chain alerting:
+
+### Key SOC Engineering Contributions:
+- **API Audit Log Telemetry Ingestion:** Configured Microsoft Sentinel Custom Data Connectors to ingest CloudVault REST API audit trails, logging file uploads, administrative privilege escalation, and external document link generation.
+- **Defender for Cloud Apps Anomaly Hunting:** Deployed KQL hunting rules correlating third-party SaaS session authentications against Microsoft Defender for Cloud Apps to detect impossible travel and bulk data exfiltration:
+  ```kql
+  CloudAppEvents
+  | where Application == "CloudVault"
+  | where ActionType in ("MassDownload", "SharingPolicyChanged", "AdminPrivilegeGrant")
+  | summarize Count = count() by AccountName, IPAddress, bin(TimeGenerated, 15m)
+  | where Count > 25
+  ```
+- **Automated Supply Chain Incident Playbooks:** Built automated Azure Logic App containment playbooks triggered by Sentinel incidents to revoke OAuth vendor grant tokens, suspend compromised contractor sessions, and alert the on-call SOC analyst.
+- **Continuous Threat Intelligence Tracking:** Integrated CISA Known Exploited Vulnerabilities (KEV) feeds and AlienVault OTX pulses to monitor vulnerabilities affecting CloudVault's underlying cloud hosting infrastructure.
+
+| SOC / TPRM Deliverable | Focus & Scope | Direct Link |
+| :--- | :--- | :--- |
+| **Vendor Inherent Availability Profile** | Assessment of vendor RPO/RTO metrics, uptime SLAs (99.9%), and downtime impact. | [View Workpaper (`01 Vendor Onboarding Assessment.xlsm`)](../GRC/third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
+| **Security Control Assessment (SOC)** | Audit of logging, encryption, and vulnerability management against ISO 27001 A.8.15 & A.8.16. | [View Workpaper (`03 Security Control Assessment.xlsx`)](../GRC/third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
+| **Third-Party Risk Register (Telemetry Risks)** | 5×5 quantitative scoring for bulk exfiltration (R-05) and multi-tenant leakage (R-01). | [View Register (`04 Third Party Risk Register.xlsm`)](../GRC/third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
+| **Management Approval Memo (SIEM Logging Gates)** | Mandatory pre-onboarding requirement for real-time audit log streaming into Microsoft Sentinel. | [View Memo (`07 Management Approval Memo.docx`)](../GRC/third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
 
 👉 **[Explore Full TPRM Assessment Module in GRC →](../GRC/third-party-risk-management-tprm/)**
 
