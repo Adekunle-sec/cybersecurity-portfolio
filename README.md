@@ -31,6 +31,16 @@ cybersecurity-portfolio/
 ├── cybersecurity-banner.svg
 ├── GRC/                                      # Governance, Risk & Compliance & Audit
 │   ├── README.md
+│   ├── third-party-risk-management-tprm/     # TPRM & Vendor Security Due Diligence (CloudVault)
+│   │   ├── README.md
+│   │   ├── 01 Vendor Onboarding Assessment.xlsm
+│   │   ├── 02 Security Evidence Review.xlsx
+│   │   ├── 03 Security Control Assessment.xlsx
+│   │   ├── 04 Third Party Risk Register.xlsm
+│   │   ├── 05 Risk Treatment Plan.xlsx
+│   │   ├── 06 Vendor Security Assessment Report.docx
+│   │   ├── 07 Management Approval Memo.docx
+│   │   └── cloud vault/                      # Raw vendor evidence pack (SOC 2, ISO 27001, Pentest)
 │   ├── case-studies/                         # Risk assessment, ISO 27001 & audit tracking
 │   └── labs/                                 # ISO 27001 audit register lab
 ├── IAM/                                      # Identity & Access Management & Governance
@@ -43,7 +53,7 @@ cybersecurity-portfolio/
     │   ├── README.md
     │   ├── sync_threat_pulse.py
     │   └── daily-threat-pulse.json
-    ├── threat-modeling-risk-assessment-saas/ # STRIDE Threat Modeling & SaaS Risk Register
+    ├── appsec-threat-modeling-student-portal/ # STRIDE Threat Modeling & SaaS Risk Register
     │   ├── README.md
     │   ├── DFD.png                           # High-res OWASP Level-1 Data Flow Diagram
     │   ├── Threat_Risk_Register.xlsx         # 1,000-row STRIDE risk calculation register
@@ -148,8 +158,23 @@ cybersecurity-portfolio/
 
 ---
 
-### 4. 🚀 Student Login Portal | Threat Modeling & Risk Assessment
-**Primary Directory:** [`./SOC/threat-modeling-risk-assessment-saas/`](./SOC/threat-modeling-risk-assessment-saas/)  
+### 4. 🏢 Flagship GRC Project: Third-Party Risk Management (TPRM) & Vendor Due Diligence
+**Primary Directory:** [`./GRC/third-party-risk-management-tprm/`](./GRC/third-party-risk-management-tprm/)  
+**Role:** Lead GRC Analyst — Third-Party Risk | **Status:** Enterprise Vendor Audit (Halisans Technologies)  
+**Core Toolset:** ISO/IEC 27001:2022 (A.5.19–A.5.23), SOC 2 Type II, NIST CSF 2.0 (GV.SC), Vendor Risk Registers, DPA Governance
+
+#### Architecture & Deliverables:
+- **Vendor Engagement:** Proposed onboarding of **CloudVault Document Workspace** (UK) for 35 clinical coordinators, staff, and mentors.
+- **Data Classification (Tier 1 Critical):** Evaluated storage of regulated Protected Health Information (PHI), employee PII, client agreements, and financial statements.
+- **Security Evidence Review:** Audited SOC 2 Type II reports, ISO/IEC 27001:2022 certificates, third-party penetration tests, and BCP/DR plans.
+- **Inherent vs. Residual 5×5 Scoring:** Calculated risks across 18 control domains, identifying critical carve-outs and missing subcontractor assurances.
+- **Contractual Governance & Memo:** Formulated formal Risk Treatment Plan and executive **Management Approval Memo** establishing pre-onboarding gates.
+- 👉 **[Explore Full TPRM Project Module →](./GRC/third-party-risk-management-tprm/)**
+
+---
+
+### 5. 🚀 Application Security (AppSec) Threat Modeling & STRIDE Audit | Student Login Portal
+**Primary Directory:** [`./SOC/appsec-threat-modeling-student-portal/`](./SOC/appsec-threat-modeling-student-portal/)  
 **Role:** Threat Modeling & Risk Specialist | **Status:** Production Security Audit (Halisans Technologies)  
 **Core Toolset:** OWASP Threat Dragon, STRIDE Framework, CVSS v3.1, Risk Registers, ISO 27001:2022, NIST SP 800-53 Rev 5
 
@@ -158,16 +183,16 @@ cybersecurity-portfolio/
 - **Three Core Processes:** Student Registration, Student Login, View Student Profile.
 - **STRIDE Threat Decomposition:** Comprehensive analysis across Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege.
 - **Primary Deliverables:**
-  - **Level-1 Data Flow Diagram (DFD):** [`DFD.png`](./SOC/threat-modeling-risk-assessment-saas/DFD.png) visual model illustrating trust boundaries and data flows.
-  - **1,000-Row Threat Risk Register:** [`Threat_Risk_Register.xlsx`](./SOC/threat-modeling-risk-assessment-saas/Threat_Risk_Register.xlsx) with calculated CVSS v3.1 scores, likelihood, and business impact.
-  - **Risk Treatment Plan:** [`Risk_Treatment_Plan.xlsx`](./SOC/threat-modeling-risk-assessment-saas/Risk_Treatment_Plan.xlsx) detailing designated owners, mitigations, and residual risk.
-  - **Control Mapping Matrix:** [`Control_Mapping_Matrix.xlsx`](./SOC/threat-modeling-risk-assessment-saas/Control_Mapping_Matrix.xlsx) mapping threats directly to ISO 27001:2022 and NIST SP 800-53 Rev 5.
-  - **24-Page Threat Model Report:** [`OWASP_Threat_Dragon_Report.pdf`](./SOC/threat-modeling-risk-assessment-saas/OWASP_Threat_Dragon_Report.pdf) and raw [`Threat_Modelling_Model.json`](./SOC/threat-modeling-risk-assessment-saas/Threat_Modelling_Model.json).
-- 👉 **[Explore Full Threat Modeling Module →](./SOC/threat-modeling-risk-assessment-saas/)**
+  - **Level-1 Data Flow Diagram (DFD):** [`DFD.png`](./SOC/appsec-threat-modeling-student-portal/DFD.png) visual model illustrating trust boundaries and data flows.
+  - **1,000-Row Threat Risk Register:** [`Threat_Risk_Register.xlsx`](./SOC/appsec-threat-modeling-student-portal/Threat_Risk_Register.xlsx) with calculated CVSS v3.1 scores, likelihood, and business impact.
+  - **Risk Treatment Plan:** [`Risk_Treatment_Plan.xlsx`](./SOC/appsec-threat-modeling-student-portal/Risk_Treatment_Plan.xlsx) detailing designated owners, mitigations, and residual risk.
+  - **Control Mapping Matrix:** [`Control_Mapping_Matrix.xlsx`](./SOC/appsec-threat-modeling-student-portal/Control_Mapping_Matrix.xlsx) mapping threats directly to ISO 27001:2022 and NIST SP 800-53 Rev 5.
+  - **24-Page Threat Model Report:** [`OWASP_Threat_Dragon_Report.pdf`](./SOC/appsec-threat-modeling-student-portal/OWASP_Threat_Dragon_Report.pdf) and raw [`Threat_Modelling_Model.json`](./SOC/appsec-threat-modeling-student-portal/Threat_Modelling_Model.json).
+- 👉 **[Explore Full Threat Modeling Module →](./SOC/appsec-threat-modeling-student-portal/)**
 
 ---
 
-### 5. 🕵️ Threat Intelligence, Hunting & Detection Engineering
+### 6. 🕵️ Threat Intelligence, Hunting & Detection Engineering
 **Primary Directory:** [`./SOC/threat-intelligence-and-detection/`](./SOC/threat-intelligence-and-detection/)  
 **Role:** Threat Intelligence & Detection Analyst | **Period:** 2026 – Present  
 **Core Toolset:** AlienVault OTX, SOCRadar, MITRE ATT&CK, VirusTotal, Filigran (OpenCTI), abuse.ch, Microsoft Sentinel, KQL

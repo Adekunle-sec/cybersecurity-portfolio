@@ -56,7 +56,7 @@ Beyond operational experience, I have independently developed technical projects
 
 ## 🚀 Architectural Project Contribution: Student Login Portal Security Assessment
 
-As part of the [Student Login Portal Threat Modeling & Risk Assessment](../SOC/threat-modeling-risk-assessment-saas/), IAM designed the **Identity Trust Perimeters**, **Authentication Mechanisms**, and **Access Authorization Controls** protecting against STRIDE Spoofing (`NST01`) and Elevation of Privilege (`NST38`):
+As part of the [Student Login Portal Threat Modeling & Risk Assessment](../SOC/appsec-threat-modeling-student-portal/), IAM designed the **Identity Trust Perimeters**, **Authentication Mechanisms**, and **Access Authorization Controls** protecting against STRIDE Spoofing (`NST01`) and Elevation of Privilege (`NST38`):
 
 ### Key IAM Engineering Contributions:
 - **Anti-Spoofing & Credential Protection (`NST01`):** Mandated Multi-Factor Authentication (MFA) via TOTP / WebAuthn, enforced sliding-window rate limiting on `/login`, and implemented salted **Argon2id** password hashing ($m=65536, t=3, p=4$) to mitigate credential stuffing.
@@ -66,9 +66,21 @@ As part of the [Student Login Portal Threat Modeling & Risk Assessment](../SOC/t
 
 | IAM Deliverable | Focus & Description | Direct Link |
 |---|---|---|
-| **Identity Architecture in DFD** | Level-1 Data Flow Diagram illustrating Student Entity, Registration, Login, and Profile trust perimeters. | [View DFD (`DFD.png`)](../SOC/threat-modeling-risk-assessment-saas/DFD.png) |
-| **Control Mapping Matrix (IAM Controls)** | Verification matrix mapping identity mitigations against ISO 27001:2022 and NIST SP 800-53 standards. | [Download Matrix (`Control_Mapping_Matrix.xlsx`)](../SOC/threat-modeling-risk-assessment-saas/Control_Mapping_Matrix.xlsx) |
-| **Full Threat Model Report** | Comprehensive 24-page technical assessment report generated via OWASP Threat Dragon v2.6.2. | [View Report (`OWASP_Threat_Dragon_Report.pdf`)](../SOC/threat-modeling-risk-assessment-saas/OWASP_Threat_Dragon_Report.pdf) |
+| **Identity Architecture in DFD** | Level-1 Data Flow Diagram illustrating Student Entity, Registration, Login, and Profile trust perimeters. | [View DFD (`DFD.png`)](../SOC/appsec-threat-modeling-student-portal/DFD.png) |
+| **Control Mapping Matrix (IAM Controls)** | Verification matrix mapping identity mitigations against ISO 27001:2022 and NIST SP 800-53 standards. | [Download Matrix (`Control_Mapping_Matrix.xlsx`)](../SOC/appsec-threat-modeling-student-portal/Control_Mapping_Matrix.xlsx) |
+| **Full Threat Model Report** | Comprehensive 24-page technical assessment report generated via OWASP Threat Dragon v2.6.2. | [View Report (`OWASP_Threat_Dragon_Report.pdf`)](../SOC/appsec-threat-modeling-student-portal/OWASP_Threat_Dragon_Report.pdf) |
+
+---
+
+## 🤝 Cross-Functional Governance: Third-Party Risk Management (TPRM) Access Controls
+
+As part of the [Third-Party Risk Management (TPRM) Assessment for CloudVault](../GRC/third-party-risk-management-tprm/), IAM engineered the **Vendor Identity Lifecycle & External Trust Perimeters**:
+- **SAML 2.0 Identity Federation:** Mandated Enterprise SSO integration linking CloudVault to corporate Entra ID, ensuring corporate credential custody and disabling local vendor password storage.
+- **Entra ID B2B Guest Lifecycle:** Enforced strict time-bound contractor guest accounts with automated 90-day access expiration and immediate offboarding deprovisioning.
+- **Conditional Access & Phishing-Resistant MFA:** Configured Conditional Access Policies requiring FIDO2 / WebAuthn MFA and compliant managed devices for all third-party administrative sessions.
+- **Quarterly Vendor Entitlement Reviews:** Aligned external access reviews to **ISO/IEC 27001:2022 Controls A.5.19 (Information Security in Supplier Relationships) & A.5.21 (Managing ICT Supply Chain)**.
+
+👉 **[Explore Full TPRM Assessment Module in GRC →](../GRC/third-party-risk-management-tprm/)**
 
 ---
 

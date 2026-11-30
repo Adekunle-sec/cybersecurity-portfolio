@@ -1,4 +1,4 @@
-# 🛡️ Student Login Portal | Threat Modeling & Risk Assessment
+# 🛡️ Application Security (AppSec) Threat Modeling & STRIDE Audit | Student Login Portal
 
 ### Halisans Technologies • Production Security Audit
 **Lead Security Analyst:** Adekunle Olanrewaju | **Status:** Production Security Audit  

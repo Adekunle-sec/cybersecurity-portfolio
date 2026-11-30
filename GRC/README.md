@@ -42,9 +42,36 @@ I am a **Governance, Risk & Compliance (GRC) Analyst** with practical expertise 
 
 ---
 
-## 🚀 Architectural Project Contribution: Student Login Portal Risk Assessment & Governance
+## 🚀 Flagship GRC Project: Third-Party Risk Management (TPRM) & Vendor Security Due Diligence
 
-As part of the [Student Login Portal Threat Modeling & Risk Assessment](../SOC/threat-modeling-risk-assessment-saas/), GRC led the **Quantitative Risk Modeling**, **Regulatory Compliance Cross-Mapping**, and **Remediation SLA Governance**:
+Located in **[`./third-party-risk-management-tprm/`](./third-party-risk-management-tprm/)**:
+
+A full-scope enterprise **Third-Party Risk Management (TPRM) Due Diligence & Vendor Security Evidence Review** conducted for **Halisans Technologies** on the proposed onboarding of **CloudVault Document Workspace** (storing sensitive employee HR records, clinical patient data, and confidential commercial agreements).
+
+### Operational Scope & Deliverables:
+- **Criticality & Inherent Risk (Tier 1):** Scoped multi-tenant SaaS hosting, evaluating 5 risk dimensions (Data Sensitivity, Privileged Access, Availability, Regulatory Compliance, Concentration).
+- **Evidence Due Diligence Audit:** Independent audit of submitted SOC 2 Type II reports, ISO/IEC 27001:2022 certifications, third-party penetration tests, and BCP/DR plans.
+- **5×5 Third-Party Risk Register:** Quantitative inherent and residual risk scoring across 18 control domains cross-mapped to ISO 27001:2022 Annex A.5.19–A.5.23 and NIST CSF Supply Chain (GV.SC).
+- **Contractual Governance & Approval Memo:** Formal Risk Treatment Plan with pre-onboarding blockers, Data Processing Agreement (DPA) riders, and executive Management Approval Memo.
+
+| TPRM Deliverable | Description | File Link |
+| :--- | :--- | :--- |
+| **01. Vendor Onboarding Assessment** | Vendor intake profile, data classification, and 5-factor inherent risk calculation. | [View Workpaper (`.xlsm`)](./third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
+| **02. Security Evidence Review** | Verification audit across vendor compliance certificates, SOC 2 reports, and testing gaps. | [View Workpaper (`.xlsx`)](./third-party-risk-management-tprm/02%20Security%20Evidence%20Review.xlsx) |
+| **03. Security Control Assessment** | 18-domain control assessment cross-mapped to ISO 27001:2022 Annex A and NIST CSF. | [View Workpaper (`.xlsx`)](./third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
+| **04. Third-Party Risk Register** | Quantitative 5×5 inherent vs. residual risk scoring register. | [View Register (`.xlsm`)](./third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
+| **05. Risk Treatment Plan** | Actionable remediation roadmaps, designated risk owners, SLAs, and pre-onboarding blockers. | [View Plan (`.xlsx`)](./third-party-risk-management-tprm/05%20Risk%20Treatment%20Plan.xlsx) |
+| **06. Vendor Security Assessment Report** | Comprehensive 22-page technical evaluation detailing testing gaps, findings, and analysis. | [View Report (`.docx`)](./third-party-risk-management-tprm/06%20Vendor%20Security%20Assessment%20Report.docx) |
+| **07. Management Approval Memo** | Executive decision briefing establishing conditional onboarding criteria and go-live gates. | [View Memo (`.docx`)](./third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
+| **Vendor Raw Evidence Pack** | Complete bundle of vendor-supplied evidence (SOC 2, ISO 27001, Pen Test, BCP/DR, DPA). | [Browse Folder (`cloud vault/`)](./third-party-risk-management-tprm/cloud%20vault/) |
+
+👉 **[Explore Full TPRM Project Module →](./third-party-risk-management-tprm/)**
+
+---
+
+## 🛡️ Architectural Project Contribution: Student Login Portal Risk Assessment & Governance
+
+As part of the [Student Login Portal Threat Modeling & Risk Assessment](../SOC/appsec-threat-modeling-student-portal/), GRC led the **Quantitative Risk Modeling**, **Regulatory Compliance Cross-Mapping**, and **Remediation SLA Governance**:
 
 ### Key GRC Engineering Contributions:
 - **Quantitative Risk Scoring (`Threat_Risk_Register.xlsx`):** Converted CVSS v3.1 base metrics into a 5×5 Likelihood & Impact matrix to compute Inherent Risk ($\text{Likelihood} \times \text{Impact}$) on a 25-scale prioritization: Critical (16–25), High (11–15), Medium (6–10), and Low (1–5).
@@ -59,9 +86,9 @@ As part of the [Student Login Portal Threat Modeling & Risk Assessment](../SOC/t
 
 | GRC Deliverable | Governance Scope & Standards | Direct Link |
 |---|---|---|
-| **1,000-Row Threat Risk Register** | Quantitative STRIDE risk assessment with CVSS v3.1 calculations and 25-scale prioritization. | [Download Register (`Threat_Risk_Register.xlsx`)](../SOC/threat-modeling-risk-assessment-saas/Threat_Risk_Register.xlsx) |
-| **Risk Treatment Plan** | Actionable mitigation matrix detailing risk owners, remediation strategies, and residual risk targets. | [Download Plan (`Risk_Treatment_Plan.xlsx`)](../SOC/threat-modeling-risk-assessment-saas/Risk_Treatment_Plan.xlsx) |
-| **Control Mapping Matrix** | Comprehensive cross-mapping to ISO/IEC 27001:2022 Annex A and NIST SP 800-53 Rev 5 controls. | [Download Matrix (`Control_Mapping_Matrix.xlsx`)](../SOC/threat-modeling-risk-assessment-saas/Control_Mapping_Matrix.xlsx) |
+| **1,000-Row Threat Risk Register** | Quantitative STRIDE risk assessment with CVSS v3.1 calculations and 25-scale prioritization. | [Download Register (`Threat_Risk_Register.xlsx`)](../SOC/appsec-threat-modeling-student-portal/Threat_Risk_Register.xlsx) |
+| **Risk Treatment Plan** | Actionable mitigation matrix detailing risk owners, remediation strategies, and residual risk targets. | [Download Plan (`Risk_Treatment_Plan.xlsx`)](../SOC/appsec-threat-modeling-student-portal/Risk_Treatment_Plan.xlsx) |
+| **Control Mapping Matrix** | Comprehensive cross-mapping to ISO/IEC 27001:2022 Annex A and NIST SP 800-53 Rev 5 controls. | [Download Matrix (`Control_Mapping_Matrix.xlsx`)](../SOC/appsec-threat-modeling-student-portal/Control_Mapping_Matrix.xlsx) |
 
 ---
 

@@ -52,9 +52,9 @@ I am a **Security Operations Center (SOC) Analyst** with hands-on technical prof
 
 ---
 
-## 🚀 Flagship Project: Student Login Portal | Threat Modeling & Risk Assessment
+## 🚀 Flagship Project: Application Security (AppSec) Threat Modeling & STRIDE Audit | Student Login Portal
 
-Located in **[`./threat-modeling-risk-assessment-saas/`](./threat-modeling-risk-assessment-saas/)**:
+Located in **[`./appsec-threat-modeling-student-portal/`](./appsec-threat-modeling-student-portal/)**:
 
 As part of this assessment, SOC and Security Engineering led the **Data Flow Diagram (DFD) Modeling**, **STRIDE Threat Decomposition**, and **Security Telemetry/Logging Architectures**:
 - **Architecture & Trust Boundary Modeling:** Developed the Level-1 DFD in OWASP Threat Dragon v2.6.2 mapping the Student Browser, 3 Core Application Processes (Registration, Login, Profile Viewing), and the isolated Student Database.
@@ -64,11 +64,11 @@ As part of this assessment, SOC and Security Engineering led the **Data Flow Dia
 
 | Deliverable | Description | File Link |
 |---|---|---|
-| **Level-1 Data Flow Diagram (DFD)** | Visual architectural model of the Student Login Portal showing trust boundaries, 3 core processes, data stores, and external student entity. | [View DFD (`DFD.png`)](./threat-modeling-risk-assessment-saas/DFD.png) |
-| **1,000-Row Threat Risk Register** | Quantitative and qualitative STRIDE risk register calculating CVSS v3.1 base scores, likelihood, and business impact. | [Download Register (`Threat_Risk_Register.xlsx`)](./threat-modeling-risk-assessment-saas/Threat_Risk_Register.xlsx) |
-| **Risk Treatment Plan** | Actionable mitigation matrix detailing risk acceptance, avoidance, mitigation, designated owners, and residual risk. | [Download Plan (`Risk_Treatment_Plan.xlsx`)](./threat-modeling-risk-assessment-saas/Risk_Treatment_Plan.xlsx) |
-| **Control Mapping Matrix** | Comprehensive cross-mapping of identified threats to ISO/IEC 27001:2022 Annex A and NIST SP 800-53 Rev 5 controls. | [Download Matrix (`Control_Mapping_Matrix.xlsx`)](./threat-modeling-risk-assessment-saas/Control_Mapping_Matrix.xlsx) |
-| **OWASP Threat Dragon Report** | 24-page formal threat assessment report summarizing architectural weaknesses and mitigation roadmaps. | [View Report (`OWASP_Threat_Dragon_Report.pdf`)](./threat-modeling-risk-assessment-saas/OWASP_Threat_Dragon_Report.pdf) |
+| **Level-1 Data Flow Diagram (DFD)** | Visual architectural model of the Student Login Portal showing trust boundaries, 3 core processes, data stores, and external student entity. | [View DFD (`DFD.png`)](./appsec-threat-modeling-student-portal/DFD.png) |
+| **1,000-Row Threat Risk Register** | Quantitative and qualitative STRIDE risk register calculating CVSS v3.1 base scores, likelihood, and business impact. | [Download Register (`Threat_Risk_Register.xlsx`)](./appsec-threat-modeling-student-portal/Threat_Risk_Register.xlsx) |
+| **Risk Treatment Plan** | Actionable mitigation matrix detailing risk acceptance, avoidance, mitigation, designated owners, and residual risk. | [Download Plan (`Risk_Treatment_Plan.xlsx`)](./appsec-threat-modeling-student-portal/Risk_Treatment_Plan.xlsx) |
+| **Control Mapping Matrix** | Comprehensive cross-mapping of identified threats to ISO/IEC 27001:2022 Annex A and NIST SP 800-53 Rev 5 controls. | [Download Matrix (`Control_Mapping_Matrix.xlsx`)](./appsec-threat-modeling-student-portal/Control_Mapping_Matrix.xlsx) |
+| **OWASP Threat Dragon Report** | 24-page formal threat assessment report summarizing architectural weaknesses and mitigation roadmaps. | [View Report (`OWASP_Threat_Dragon_Report.pdf`)](./appsec-threat-modeling-student-portal/OWASP_Threat_Dragon_Report.pdf) |
 
 ---
 
@@ -82,6 +82,18 @@ An automated daily threat intelligence feed synchronized via GitHub Actions. It 
 - **Telemetry Tracker:** [`SOC/telemetry/daily-threat-pulse.json`](./telemetry/daily-threat-pulse.json)
 - **Live Operations Dashboard:** [`SOC/telemetry/README.md`](./telemetry/README.md)
 - **Automated Workflow:** [`.github/workflows/daily-cti-sync.yml`](../.github/workflows/daily-cti-sync.yml)
+
+---
+
+## 🔗 Supply Chain Telemetry: Third-Party Risk Management (TPRM) Integration
+
+As part of the enterprise [Third-Party Risk Management (TPRM) Assessment for CloudVault](../GRC/third-party-risk-management-tprm/), the SOC engineered continuous vendor telemetry monitoring and supply chain alerting:
+- **API Audit Log Telemetry:** Configured Microsoft Sentinel Data Connectors to ingest CloudVault REST API audit logs, tracking administrative privilege escalation and bulk document exports.
+- **Anomalous Sign-In & Exfiltration Detection:** Deployed KQL hunting rules correlating third-party SaaS session authentications against Defender for Cloud Apps:
+  `CloudAppEvents | where Application == "CloudVault" and ActionType in ("MassDownload", "SharingPolicyChanged")`
+- **Supply Chain Incident Playbooks:** Designed automated Azure Logic App containment playbooks to revoke OAuth vendor grant tokens and isolate compromised vendor integrations immediately upon alert generation.
+
+👉 **[Explore Full TPRM Assessment Module in GRC →](../GRC/third-party-risk-management-tprm/)**
 
 ---
 
