@@ -164,11 +164,11 @@ cybersecurity-portfolio/
 **Core Toolset:** ISO/IEC 27001:2022 (A.5.19–A.5.23), SOC 2 Type II, NIST CSF 2.0 (GV.SC), Vendor Risk Registers, DPA Governance
 
 #### Architecture & Deliverables:
-- **Vendor Engagement:** Proposed onboarding of **CloudVault Document Workspace** (UK) for 35 clinical coordinators, staff, and mentors.
-- **Data Classification (Tier 1 Critical):** Evaluated storage of regulated Protected Health Information (PHI), employee PII, client agreements, and financial statements.
-- **Security Evidence Review:** Audited SOC 2 Type II reports, ISO/IEC 27001:2022 certificates, third-party penetration tests, and BCP/DR plans.
-- **Inherent vs. Residual 5×5 Scoring:** Calculated risks across 18 control domains, identifying critical carve-outs and missing subcontractor assurances.
-- **Contractual Governance & Memo:** Formulated formal Risk Treatment Plan and executive **Management Approval Memo** establishing pre-onboarding gates.
+- **Vendor Engagement:** Proposed onboarding of **CloudVault Document Workspace** (CloudVault Solutions Ltd.) for ~35 staff and mentors.
+- **Data Classification (Moderate–High Criticality):** Evaluated storage of employee records, client agreements, internal procedures, and selected financial documents subject to EU/UK GDPR and NDPA obligations.
+- **Security Evidence Review (`MHP01`–`MHP06`):** Audited SOC 2 Type II (`CV-SOC2-2025-04`), ISO/IEC 27001:2022 certificate (`CV-ISMS-2024-117`), independent penetration test (`CV-PT-2026-01`), VSQ, Draft DPA (`CV-DPA-3.2`), and BCP/DR summary (`CV-BCDR-2026-02`).
+- **Inherent vs. Residual 5×5 Scoring:** Evaluated 8 control domains (`C-01`–`C-08`) translating into 19 distinct risks (`R-01`–`R-19`, including 5 Critical and 11 High current residual risks).
+- **Contractual Governance & Memo:** Formulated prioritized Risk Treatment Plan (`P1`–`P4`) and executive **Management Approval Memo** establishing conditional approval with 15 Dec 2026 pre-onboarding blockers and 31 Jan 2027 POA&M gates.
 - 👉 **[Explore Full TPRM Project Module →](./GRC/third-party-risk-management-tprm/)**
 
 ---

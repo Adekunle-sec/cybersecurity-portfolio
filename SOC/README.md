@@ -107,8 +107,8 @@ As part of the enterprise **Third-Party Risk Management (TPRM) Assessment for Cl
 | SOC / TPRM Deliverable | Focus & Scope | Direct Link |
 | :--- | :--- | :--- |
 | **Vendor Inherent Availability Profile** | Assessment of vendor RPO/RTO metrics, uptime SLAs (99.9%), and downtime impact. | [View Workpaper (`01 Vendor Onboarding Assessment.xlsm`)](../GRC/third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
-| **Security Control Assessment (SOC)** | Audit of logging, encryption, and vulnerability management against ISO 27001 A.8.15 & A.8.16. | [View Workpaper (`03 Security Control Assessment.xlsx`)](../GRC/third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
-| **Third-Party Risk Register (Telemetry Risks)** | 5×5 quantitative scoring for bulk exfiltration (R-05) and multi-tenant leakage (R-01). | [View Register (`04 Third Party Risk Register.xlsm`)](../GRC/third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
+| **Security Control Assessment (SOC)** | Audit of `C-04` (Vulnerability Remediation), `C-05` (Logging & Alerting), and `C-06` (Resilience) against ISO 27001 A.8.8, A.8.15, A.8.16, and A.5.30. | [View Workpaper (`03 Security Control Assessment.xlsx`)](../GRC/third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
+| **Third-Party Risk Register (Telemetry & AppSec Risks)** | 5×5 quantitative scoring for Cross-Tenant IDOR (`R-02`), API Rate Limiting (`R-08`), Untested Admin Console (`R-10`), Log Forwarding Outage (`R-11`), and DR RTO / Restore Gaps (`R-13`, `R-14`). | [View Register (`04 Third Party Risk Register.xlsm`)](../GRC/third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
 | **Management Approval Memo (SIEM Logging Gates)** | Mandatory pre-onboarding requirement for real-time audit log streaming into Microsoft Sentinel. | [View Memo (`07 Management Approval Memo.docx`)](../GRC/third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
 
 👉 **[Explore Full TPRM Assessment Module in GRC →](../GRC/third-party-risk-management-tprm/)**

@@ -46,24 +46,24 @@ I am a **Governance, Risk & Compliance (GRC) Analyst** with practical expertise 
 
 Located in **[`./third-party-risk-management-tprm/`](./third-party-risk-management-tprm/)**:
 
-A full-scope enterprise **Third-Party Risk Management (TPRM) Due Diligence & Vendor Security Evidence Review** conducted for **Halisans Technologies** on the proposed onboarding of **CloudVault Document Workspace** (storing sensitive employee HR records, clinical patient data, and confidential commercial agreements).
+A full-scope pre-onboarding **Third-Party Risk Management (TPRM) Security Evidence Review & Risk Assessment** conducted for **Halisans Technologies** on the proposed onboarding of **CloudVault Document Workspace** (storing employee records, client agreements, internal procedures, and selected financial documents for ~35 staff and mentors).
 
 ### Operational Scope & Deliverables:
-- **Criticality & Inherent Risk (Tier 1):** Scoped multi-tenant SaaS hosting, evaluating 5 risk dimensions (Data Sensitivity, Privileged Access, Availability, Regulatory Compliance, Concentration).
-- **Evidence Due Diligence Audit:** Independent audit of submitted SOC 2 Type II reports, ISO/IEC 27001:2022 certifications, third-party penetration tests, and BCP/DR plans.
-- **5×5 Third-Party Risk Register:** Quantitative inherent and residual risk scoring across 18 control domains cross-mapped to ISO 27001:2022 Annex A.5.19–A.5.23 and NIST CSF Supply Chain (GV.SC).
-- **Contractual Governance & Approval Memo:** Formal Risk Treatment Plan with pre-onboarding blockers, Data Processing Agreement (DPA) riders, and executive Management Approval Memo.
+- **Intake & 5-Factor Inherent Risk:** Scoped multi-tenant SaaS hosting across Data Sensitivity, System Access, Availability, Regulatory Obligations (EU/UK GDPR & NDPA), and Vendor Concentration.
+- **Evidence Due Diligence Audit (`MHP01`–`MHP06`):** Audited SOC 2 Type II (`CV-SOC2-2025-04`), ISO/IEC 27001:2022 (`CV-ISMS-2024-117`), penetration test (`CV-PT-2026-01`), VSQ, Draft DPA (`CV-DPA-3.2`), and BCP/DR summary (`CV-BCDR-2026-02`).
+- **8-Domain Control Assessment & 19-Risk Register:** Evaluated 8 control domains (`C-01`–`C-08`) mapped to ISO/IEC 27001:2022 Annex A and NIST CSF 2.0, translating into 19 scored risks (`R-01`–`R-19`, including 5 Critical and 11 High current residual risks).
+- **Contractual Governance & Approval Memo:** Prioritized Risk Treatment Plan (`P1`–`P4`) with DPA Clauses 4, 6, 7, 9, and 11 redlines and an executive **Management Approval Memo** establishing conditional approval with a 15 December 2026 blocker gate.
 
 | TPRM Deliverable | Description | File Link |
 | :--- | :--- | :--- |
-| **01. Vendor Onboarding Assessment** | Vendor intake profile, data classification, and 5-factor inherent risk calculation. | [View Workpaper (`.xlsm`)](./third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
-| **02. Security Evidence Review** | Verification audit across vendor compliance certificates, SOC 2 reports, and testing gaps. | [View Workpaper (`.xlsx`)](./third-party-risk-management-tprm/02%20Security%20Evidence%20Review.xlsx) |
-| **03. Security Control Assessment** | 18-domain control assessment cross-mapped to ISO 27001:2022 Annex A and NIST CSF. | [View Workpaper (`.xlsx`)](./third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
-| **04. Third-Party Risk Register** | Quantitative 5×5 inherent vs. residual risk scoring register. | [View Register (`.xlsm`)](./third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
-| **05. Risk Treatment Plan** | Actionable remediation roadmaps, designated risk owners, SLAs, and pre-onboarding blockers. | [View Plan (`.xlsx`)](./third-party-risk-management-tprm/05%20Risk%20Treatment%20Plan.xlsx) |
-| **06. Vendor Security Assessment Report** | Comprehensive 22-page technical evaluation detailing testing gaps, findings, and analysis. | [View Report (`.docx`)](./third-party-risk-management-tprm/06%20Vendor%20Security%20Assessment%20Report.docx) |
-| **07. Management Approval Memo** | Executive decision briefing establishing conditional onboarding criteria and go-live gates. | [View Memo (`.docx`)](./third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
-| **Vendor Raw Evidence Pack** | Complete bundle of vendor-supplied evidence (SOC 2, ISO 27001, Pen Test, BCP/DR, DPA). | [Browse Folder (`cloud vault/`)](./third-party-risk-management-tprm/cloud%20vault/) |
+| **01. Vendor Onboarding Assessment** | Vendor profile, business intake context, and 5-factor inherent risk screening. | [View Workpaper (`.xlsm`)](./third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
+| **02. Security Evidence Review** | Verification audit log across `MHP01`–`MHP06` exceptions, scope limitations, and follow-up clarifications. | [View Workpaper (`.xlsx`)](./third-party-risk-management-tprm/02%20Security%20Evidence%20Review.xlsx) |
+| **03. Security Control Assessment** | 8-domain control effectiveness matrix (`C-01`–`C-08`) mapped to ISO 27001:2022 Annex A and NIST CSF 2.0. | [View Workpaper (`.xlsx`)](./third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
+| **04. Third-Party Risk Register** | 19-risk quantitative 5×5 inherent vs. residual risk register (`R-01`–`R-19`). | [View Register (`.xlsm`)](./third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
+| **05. Risk Treatment Plan** | Prioritized remediation roadmap (`P1`–`P4`), pre-contract/pre-go-live blockers, and verification criteria. | [View Plan (`.xlsx`)](./third-party-risk-management-tprm/05%20Risk%20Treatment%20Plan.xlsx) |
+| **06. Vendor Security Assessment Report** | Formal pre-onboarding security assessment report (v1.0, 29 Nov 2026) detailing findings and gaps. | [View Report (`.docx`)](./third-party-risk-management-tprm/06%20Vendor%20Security%20Assessment%20Report.docx) |
+| **07. Management Approval Memo** | Executive conditional approval memo defining 15 Dec 2026 blockers, POA&M milestones, and exit triggers. | [View Memo (`.docx`)](./third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
+| **Vendor Raw Evidence Pack** | Complete bundle of vendor-supplied evidence (`MHP01`–`MHP06` + Halisans Assessment Brief). | [Browse Folder (`cloud vault/`)](./third-party-risk-management-tprm/cloud%20vault/) |
 
 👉 **[Explore Full TPRM Project Module →](./third-party-risk-management-tprm/)**
 

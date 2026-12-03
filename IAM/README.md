@@ -87,8 +87,8 @@ As part of the enterprise **Third-Party Risk Management (TPRM) Assessment for Cl
 | IAM / TPRM Deliverable | Focus & Scope | Direct Link |
 | :--- | :--- | :--- |
 | **Vendor Onboarding Identity Profile** | User access tiering, SAML 2.0 SSO configuration, and authentication risk scoring. | [View Workpaper (`01 Vendor Onboarding Assessment.xlsm`)](../GRC/third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
-| **Security Control Assessment (IAM)** | Verification of access controls across ISO 27001 A.8.2, A.8.5, and NIST IA-2. | [View Workpaper (`03 Security Control Assessment.xlsx`)](../GRC/third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
-| **Third-Party Risk Register (Access Risks)** | 5×5 quantitative scoring for credential stuffing (R-03) and vendor admin compromise (R-04). | [View Register (`04 Third Party Risk Register.xlsm`)](../GRC/third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
+| **Security Control Assessment (IAM)** | Verification of `C-01` (Privileged MFA) & `C-02` (Least Privilege / Reviews) across ISO 27001 A.5.15, A.5.18, A.8.2, and A.8.5. | [View Workpaper (`03 Security Control Assessment.xlsx`)](../GRC/third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
+| **Third-Party Risk Register (Access Risks)** | 5×5 quantitative scoring for Support Admin MFA Bypass (`R-01`), Delayed Leaver Offboarding (`R-03`), Incomplete Access Reviews (`R-04`), Service Account Rotation (`R-05`), and Paywalled SSO (`R-06`). | [View Register (`04 Third Party Risk Register.xlsm`)](../GRC/third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
 | **Management Approval Memo (Access Gates)** | Pre-onboarding mandatory conditions requiring SSO validation before production migration. | [View Memo (`07 Management Approval Memo.docx`)](../GRC/third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
 
 👉 **[Explore Full TPRM Assessment Module in GRC →](../GRC/third-party-risk-management-tprm/)**
