@@ -89,10 +89,11 @@ An automated daily threat intelligence feed synchronized via GitHub Actions. It 
 
 Located in **[`../GRC/third-party-risk-management-tprm/`](../GRC/third-party-risk-management-tprm/)**:
 
-As part of the enterprise **Third-Party Risk Management (TPRM) Assessment for CloudVault**, the SOC engineered continuous vendor telemetry ingestion, threat hunting, and supply chain alerting:
+As part of the enterprise **Third-Party Risk Management (TPRM) Program** across **[CloudVault Solutions Ltd.](../GRC/third-party-risk-management-tprm/cloudvault-solutions/)** and **[Meridian Health Partners](../GRC/third-party-risk-management-tprm/meridian-health-partners/)**, the SOC engineered continuous vendor telemetry ingestion, vulnerability validation gates, and supply chain alerting:
 
 ### Key SOC Engineering Contributions:
-- **API Audit Log Telemetry Ingestion:** Configured Microsoft Sentinel Custom Data Connectors to ingest CloudVault REST API audit trails, logging file uploads, administrative privilege escalation, and external document link generation.
+- **API Audit Log Telemetry Ingestion (CloudVault `R-11`):** Required remediation of `CC7.2` log-forwarding gaps and configured Microsoft Sentinel ingestion of CloudVault audit trails before production go-live.
+- **Vulnerability & Segmentation Triage (Meridian `R-04`–`R-06`):** Audited the `18 Apr 2025` TSS scan (`187` findings), identifying **4 EOL Windows Server 2012 R2 hosts (`V-01`, CVSS 10.0)**, **7 wormable SMB RCE servers (`V-02`, CVSS 9.8)**, **Apache Log4j (`V-03`, CVSS 9.8)**, and unassessed medical devices on **`VLAN 90`**—enforcing independent validation rescans and firewall ACL verification prior to onboarding.
 - **Defender for Cloud Apps Anomaly Hunting:** Deployed KQL hunting rules correlating third-party SaaS session authentications against Microsoft Defender for Cloud Apps to detect impossible travel and bulk data exfiltration:
   ```kql
   CloudAppEvents
@@ -101,15 +102,12 @@ As part of the enterprise **Third-Party Risk Management (TPRM) Assessment for Cl
   | summarize Count = count() by AccountName, IPAddress, bin(TimeGenerated, 15m)
   | where Count > 25
   ```
-- **Automated Supply Chain Incident Playbooks:** Built automated Azure Logic App containment playbooks triggered by Sentinel incidents to revoke OAuth vendor grant tokens, suspend compromised contractor sessions, and alert the on-call SOC analyst.
-- **Continuous Threat Intelligence Tracking:** Integrated CISA Known Exploited Vulnerabilities (KEV) feeds and AlienVault OTX pulses to monitor vulnerabilities affecting CloudVault's underlying cloud hosting infrastructure.
+- **Ransomware Resilience & Continuous Threat Intelligence (`R-07`, `R-08`, `R-13`, `R-14`):** Correlated CISA KEV vulnerability intelligence against vendor stacks and enforced SIEM alerting, immutable backup verification, and DR RTO retesting (`11h` vs. `≤8h` target).
 
 | SOC / TPRM Deliverable | Focus & Scope | Direct Link |
 | :--- | :--- | :--- |
-| **Vendor Inherent Availability Profile** | Assessment of vendor RPO/RTO metrics, uptime SLAs (99.9%), and downtime impact. | [View Workpaper (`01 Vendor Onboarding Assessment.xlsm`)](../GRC/third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
-| **Security Control Assessment (SOC)** | Audit of `C-04` (Vulnerability Remediation), `C-05` (Logging & Alerting), and `C-06` (Resilience) against ISO 27001 A.8.8, A.8.15, A.8.16, and A.5.30. | [View Workpaper (`03 Security Control Assessment.xlsx`)](../GRC/third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
-| **Third-Party Risk Register (Telemetry & AppSec Risks)** | 5×5 quantitative scoring for Cross-Tenant IDOR (`R-02`), API Rate Limiting (`R-08`), Untested Admin Console (`R-10`), Log Forwarding Outage (`R-11`), and DR RTO / Restore Gaps (`R-13`, `R-14`). | [View Register (`04 Third Party Risk Register.xlsm`)](../GRC/third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
-| **Management Approval Memo (SIEM Logging Gates)** | Mandatory pre-onboarding requirement for real-time audit log streaming into Microsoft Sentinel. | [View Memo (`07 Management Approval Memo.docx`)](../GRC/third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
+| **CloudVault — Control & Risk Artifacts** | Audit of `C-04`–`C-06` (`R-02` IDOR, `R-08` Rate Limit, `R-10` Admin Console, `R-11` SIEM, `R-13`/`R-14` DR) & go-live gates. | [View Risk Register (`04` — CloudVault)](../GRC/third-party-risk-management-tprm/cloudvault-solutions/04%20Third%20Party%20Risk%20Register.xlsm) · [Approval Memo (`07`)](../GRC/third-party-risk-management-tprm/cloudvault-solutions/07%20Management%20Approval%20Memo.docx) |
+| **Meridian — Control & Risk Artifacts** | Audit of `C-04`–`C-06` (`R-04`–`R-09`: `V-01`–`V-03`, `VLAN 90`, missing SIEM & ransomware BCDR) & Gate 1–3 blockers. | [View Risk Register (`04` — Meridian)](../GRC/third-party-risk-management-tprm/meridian-health-partners/04%20Alistrong-MHP-Third%20Party%20Risk%20Register.xlsm) · [Assessment Report (`06`)](../GRC/third-party-risk-management-tprm/meridian-health-partners/06%20Alistrong-MHP-Vendor%20Security%20Assessment%20Report.docx) |
 
 👉 **[Explore Full TPRM Assessment Module in GRC →](../GRC/third-party-risk-management-tprm/)**
 

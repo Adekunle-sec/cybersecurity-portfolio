@@ -76,20 +76,18 @@ As part of the [Student Login Portal Threat Modeling & Risk Assessment](../SOC/a
 
 Located in **[`../GRC/third-party-risk-management-tprm/`](../GRC/third-party-risk-management-tprm/)**:
 
-As part of the enterprise **Third-Party Risk Management (TPRM) Assessment for CloudVault**, IAM engineered the **Vendor Identity Lifecycle, External Trust Perimeters, and Access Control Governance**:
+As part of the enterprise **Third-Party Risk Management (TPRM) Program** across **[CloudVault Solutions Ltd.](../GRC/third-party-risk-management-tprm/cloudvault-solutions/)** and **[Meridian Health Partners](../GRC/third-party-risk-management-tprm/meridian-health-partners/)**, IAM engineered the **Vendor Identity Lifecycle, External Trust Perimeters, and Access Control Governance**:
 
 ### Key IAM Engineering Contributions:
-- **SAML 2.0 Identity Federation:** Mandated Enterprise SSO integration linking CloudVault to corporate Microsoft Entra ID. This guarantees complete corporate credential custody, prevents shadow IT user accounts, and enforces centralized session invalidation.
-- **Entra ID B2B Guest Lifecycle:** Enforced strict time-bound contractor and vendor guest accounts with automated 90-day access expiration and same-day offboarding deprovisioning workflows.
-- **Conditional Access & Phishing-Resistant MFA:** Configured Conditional Access Policies requiring FIDO2 / WebAuthn hardware tokens and compliant Intune-managed devices for all third-party administrative sessions.
-- **Quarterly Vendor Entitlement Reviews:** Aligned external contractor access reviews to **ISO/IEC 27001:2022 Controls A.5.19 (Supplier Relationships) & A.5.21 (ICT Supply Chain)** to eliminate permission bloat and enforce Separation of Duties (SoD).
+- **SAML 2.0 Identity Federation (`R-06`):** Mandated Enterprise SSO integration linking CloudVault to corporate Microsoft Entra ID, guaranteeing corporate credential custody, eliminating shadow accounts, and enforcing centralized session invalidation.
+- **Privileged MFA & Credential Hygiene Enforcement (`R-01`):** Flagged password-only support admin access (CloudVault) and active default printer web credentials (`V-04`, CVSS 9.1) / SNMP `'public'` strings (`V-09`) at Meridian Health Partners, requiring 100% phishing-resistant FIDO2/WebAuthn MFA as a pre-onboarding blocker.
+- **Least Privilege & Host Hardening (`R-02`, `R-03`, `R-04`, `R-05`):** Enforced ≤4-hour vendor leaver deprovisioning (remediating SOC 2 `CC6.2` 2/20 exceptions), quarterly privileged access reviews (`CC6.1` 3/25 exceptions), ≤90-day service account rotation, and remediation of 12 unquoted Windows service paths (`V-07`, CVSS 7.8).
+- **Quarterly Vendor Entitlement Reviews:** Aligned external vendor access reviews to **ISO/IEC 27001:2022 Controls A.5.15, A.5.17, A.5.18, A.5.19, A.8.2, and A.8.5**.
 
 | IAM / TPRM Deliverable | Focus & Scope | Direct Link |
 | :--- | :--- | :--- |
-| **Vendor Onboarding Identity Profile** | User access tiering, SAML 2.0 SSO configuration, and authentication risk scoring. | [View Workpaper (`01 Vendor Onboarding Assessment.xlsm`)](../GRC/third-party-risk-management-tprm/01%20Vendor%20Onboarding%20Assessment.xlsm) |
-| **Security Control Assessment (IAM)** | Verification of `C-01` (Privileged MFA) & `C-02` (Least Privilege / Reviews) across ISO 27001 A.5.15, A.5.18, A.8.2, and A.8.5. | [View Workpaper (`03 Security Control Assessment.xlsx`)](../GRC/third-party-risk-management-tprm/03%20Security%20Control%20Assessment.xlsx) |
-| **Third-Party Risk Register (Access Risks)** | 5×5 quantitative scoring for Support Admin MFA Bypass (`R-01`), Delayed Leaver Offboarding (`R-03`), Incomplete Access Reviews (`R-04`), Service Account Rotation (`R-05`), and Paywalled SSO (`R-06`). | [View Register (`04 Third Party Risk Register.xlsm`)](../GRC/third-party-risk-management-tprm/04%20Third%20Party%20Risk%20Register.xlsm) |
-| **Management Approval Memo (Access Gates)** | Pre-onboarding mandatory conditions requiring SSO validation before production migration. | [View Memo (`07 Management Approval Memo.docx`)](../GRC/third-party-risk-management-tprm/07%20Management%20Approval%20Memo.docx) |
+| **CloudVault — Control & Risk Artifacts** | Access controls (`C-01`, `C-02`) and identity risks (`R-01`, `R-03`–`R-06`) with SSO onboarding gates. | [View Risk Register (`04` — CloudVault)](../GRC/third-party-risk-management-tprm/cloudvault-solutions/04%20Third%20Party%20Risk%20Register.xlsm) · [Approval Memo (`07`)](../GRC/third-party-risk-management-tprm/cloudvault-solutions/07%20Management%20Approval%20Memo.docx) |
+| **Meridian — Control & Risk Artifacts** | Credential hygiene (`C-01` / `R-01`: `V-04`, `V-09`) & unquoted service path escalation (`C-02` / `R-02`: `V-07`). | [View Risk Register (`04` — Meridian)](../GRC/third-party-risk-management-tprm/meridian-health-partners/04%20Alistrong-MHP-Third%20Party%20Risk%20Register.xlsm) · [Control Review (`03`)](../GRC/third-party-risk-management-tprm/meridian-health-partners/03%20Alistrong-MHP-Security%20Control%20Assessment.xlsx) |
 
 👉 **[Explore Full TPRM Assessment Module in GRC →](../GRC/third-party-risk-management-tprm/)**
 

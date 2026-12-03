@@ -31,16 +31,15 @@ cybersecurity-portfolio/
 ├── cybersecurity-banner.svg
 ├── GRC/                                      # Governance, Risk & Compliance & Audit
 │   ├── README.md
-│   ├── third-party-risk-management-tprm/     # TPRM & Vendor Security Due Diligence (CloudVault)
-│   │   ├── README.md
-│   │   ├── 01 Vendor Onboarding Assessment.xlsm
-│   │   ├── 02 Security Evidence Review.xlsx
-│   │   ├── 03 Security Control Assessment.xlsx
-│   │   ├── 04 Third Party Risk Register.xlsm
-│   │   ├── 05 Risk Treatment Plan.xlsx
-│   │   ├── 06 Vendor Security Assessment Report.docx
-│   │   ├── 07 Management Approval Memo.docx
-│   │   └── cloud vault/                      # Raw vendor evidence pack (SOC 2, ISO 27001, Pentest)
+│   ├── third-party-risk-management-tprm/     # TPRM & Vendor Security Due Diligence Program
+│   │   ├── README.md                         # Master TPRM Registry (2 Vendor Assessments)
+│   │   ├── cloudvault-solutions/             # CloudVault SaaS TPRM (Conditionally Approved)
+│   │   │   ├── README.md
+│   │   │   ├── 01–07 Workpapers, Report & Memo
+│   │   │   └── cloud vault/                  # Vendor raw evidence pack (MHP01–MHP06)
+│   │   └── meridian-health-partners/         # Meridian Healthcare TPRM (Deferred / Blocked)
+│   │       ├── README.md
+│   │       └── 01–07 Alistrong-MHP Workpapers, Report & Memo
 │   ├── case-studies/                         # Risk assessment, ISO 27001 & audit tracking
 │   └── labs/                                 # ISO 27001 audit register lab
 ├── IAM/                                      # Identity & Access Management & Governance
@@ -158,18 +157,15 @@ cybersecurity-portfolio/
 
 ---
 
-### 4. 🏢 Flagship GRC Project: Third-Party Risk Management (TPRM) & Vendor Due Diligence
+### 4. 🏢 Flagship GRC Program: Third-Party Risk Management (TPRM) & Vendor Due Diligence
 **Primary Directory:** [`./GRC/third-party-risk-management-tprm/`](./GRC/third-party-risk-management-tprm/)  
-**Role:** Lead GRC Analyst — Third-Party Risk | **Status:** Enterprise Vendor Audit (Halisans Technologies)  
-**Core Toolset:** ISO/IEC 27001:2022 (A.5.19–A.5.23), SOC 2 Type II, NIST CSF 2.0 (GV.SC), Vendor Risk Registers, DPA Governance
+**Role:** Lead GRC Analyst — Third-Party Risk | **Status:** Multi-Vendor Enterprise TPRM (Halisans Technologies)  
+**Core Toolset:** ISO/IEC 27001:2022 (A.5.19–A.5.23), SOC 2 Type II, NIST CSF 2.0 (GV.SC), Vendor Risk Registers, DPA / HIPAA BAA Governance
 
-#### Architecture & Deliverables:
-- **Vendor Engagement:** Proposed onboarding of **CloudVault Document Workspace** (CloudVault Solutions Ltd.) for ~35 staff and mentors.
-- **Data Classification (Moderate–High Criticality):** Evaluated storage of employee records, client agreements, internal procedures, and selected financial documents subject to EU/UK GDPR and NDPA obligations.
-- **Security Evidence Review (`MHP01`–`MHP06`):** Audited SOC 2 Type II (`CV-SOC2-2025-04`), ISO/IEC 27001:2022 certificate (`CV-ISMS-2024-117`), independent penetration test (`CV-PT-2026-01`), VSQ, Draft DPA (`CV-DPA-3.2`), and BCP/DR summary (`CV-BCDR-2026-02`).
-- **Inherent vs. Residual 5×5 Scoring:** Evaluated 8 control domains (`C-01`–`C-08`) translating into 19 distinct risks (`R-01`–`R-19`, including 5 Critical and 11 High current residual risks).
-- **Contractual Governance & Memo:** Formulated prioritized Risk Treatment Plan (`P1`–`P4`) and executive **Management Approval Memo** establishing conditional approval with 15 Dec 2026 pre-onboarding blockers and 31 Jan 2027 POA&M gates.
-- 👉 **[Explore Full TPRM Project Module →](./GRC/third-party-risk-management-tprm/)**
+#### Completed Vendor Due Diligence Engagements:
+- **[1. CloudVault Solutions Ltd. (`cloudvault-solutions/`)](./GRC/third-party-risk-management-tprm/cloudvault-solutions/):** Multi-tenant Document Workspace SaaS for ~35 staff/mentors. Audited `MHP01`–`MHP06` across `8` domains (`C-01`–`C-08`) and `19` risks (`R-01`–`R-19`). **Disposition:** 🟡 **Conditionally Approved** *(hold on production go-live until `15 Dec 2026` blockers close)*.
+- **[2. Meridian Health Partners (`meridian-health-partners/`)](./GRC/third-party-risk-management-tprm/meridian-health-partners/):** Employee healthcare service provider handling PHI & billing records. Identified `5/6` missing evidence packs, an outdated `18 Apr 2025` TSS scan with `187` unpatched flaws (`V-01` EOL Windows Server 2012 R2, `V-02` SMB RCE, `V-03` Log4j), excluded `VLAN 90` medical devices, `8` ineffective domains (`C-01`–`C-08`), and `12` Critical/High risks (`R-01`–`R-12`). **Disposition:** 🔴 **Deferred / Onboarding Blocked** *(strict hold pending Gates 1–3 by `08 Jan 2027`)*.
+- 👉 **[Explore Full TPRM Program Registry →](./GRC/third-party-risk-management-tprm/)**
 
 ---
 
