@@ -38,7 +38,7 @@ The synchronization workflow executes daily via GitHub Actions, recording threat
 ---
 
 ### Automated Pipeline Details
-- **Sync Schedule:** Every day at `08:00 UTC` (09:00 Lagos WAT)
+- **Sync Schedule:** Automated daily with triple-redundant off-peak windows (`07:17 UTC`, `14:43 UTC`, `20:23 UTC` — `08:17 / 15:43 / 21:23 Lagos WAT`)
 - **Workflow Path:** [`.github/workflows/daily-cti-sync.yml`](../../.github/workflows/daily-cti-sync.yml)
 - **Data Source:** CISA KEV JSON API & Internal SOC SIEM/EDR baseline
 - **Maintainer:** Adekunle Olanrewaju ([tayour.ola@gmail.com](mailto:tayour.ola@gmail.com))

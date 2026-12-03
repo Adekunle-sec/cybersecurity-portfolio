@@ -104,14 +104,24 @@ def update_pulse():
         except Exception:
             existing_data = []
 
-    # Update or append today's entry
-    updated = False
-    for i, entry in enumerate(existing_data):
-        if entry.get("date") == date_str:
-            existing_data[i] = record
-            updated = True
-            break
-    if not updated:
+    # Update or append today's entry (idempotent for multi-slot daily fallback schedules)
+    force_sync = os.environ.get("FORCE_SYNC") == "1"
+    existing_idx = next((i for i, entry in enumerate(existing_data) if entry.get("date") == date_str), None)
+
+    if existing_idx is not None and not force_sync:
+        prev = existing_data[existing_idx]
+        prev_cti = prev.get("cti_pulse", {})
+        new_cti = record.get("cti_pulse", {})
+        if (
+            prev_cti.get("cisa_kev_total") == new_cti.get("cisa_kev_total")
+            and prev_cti.get("latest_exploited_cves") == new_cti.get("latest_exploited_cves")
+        ):
+            print(f"[=] Threat pulse already synchronized for {date_str} with identical CISA KEV snapshot. Skipping duplicate write.")
+            return
+
+    if existing_idx is not None:
+        existing_data[existing_idx] = record
+    else:
         existing_data.append(record)
 
     # Keep at most last 90 days
@@ -171,7 +181,7 @@ The synchronization workflow executes daily via GitHub Actions, recording threat
 ---
 
 ### Automated Pipeline Details
-- **Sync Schedule:** Every day at `08:00 UTC` (09:00 Lagos WAT)
+- **Sync Schedule:** Automated daily with triple-redundant off-peak windows (`07:17 UTC`, `14:43 UTC`, `20:23 UTC` — `08:17 / 15:43 / 21:23 Lagos WAT`)
 - **Workflow Path:** [`.github/workflows/daily-cti-sync.yml`](../../.github/workflows/daily-cti-sync.yml)
 - **Data Source:** CISA KEV JSON API & Internal SOC SIEM/EDR baseline
 - **Maintainer:** Adekunle Olanrewaju ([tayour.ola@gmail.com](mailto:tayour.ola@gmail.com))

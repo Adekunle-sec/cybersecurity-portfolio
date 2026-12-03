@@ -2,8 +2,15 @@ name: Daily CTI Pulse Sync
 
 on:
   schedule:
-    - cron: '0 8 * * *'
+    # Off-peak triple-redundant schedule so GitHub Actions queue drops never leave a day blank
+    - cron: '17 7 * * *'   # Primary daily sync (07:17 UTC / 08:17 WAT)
+    - cron: '43 14 * * *'  # Midday fallback & KEV check (14:43 UTC / 15:43 WAT)
+    - cron: '23 20 * * *'  # Evening safety net (20:23 UTC / 21:23 WAT)
   workflow_dispatch:
+
+concurrency:
+  group: daily-cti-sync
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -23,6 +30,8 @@ jobs:
           python-version: '3.11'
 
       - name: Update Threat Intelligence Pulse
+        env:
+          FORCE_SYNC: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: |
           python SOC/telemetry/sync_threat_pulse.py
 
@@ -32,8 +41,9 @@ jobs:
           git config user.email "tayour.ola@gmail.com"
           git add SOC/telemetry/
           if git diff --staged --quiet; then
-            echo "No changes detected today."
+            echo "Today's CTI pulse is already up to date — no duplicate commit needed."
           else
-            git commit -m "chore(cti): sync daily threat intelligence pulse and metrics [$(date +'%Y-%m-%d')]"
+            git commit -m "chore(cti): sync daily threat intelligence pulse and metrics [$(date -u +'%Y-%m-%d')]"
+            git pull --rebase --autostash origin main
             git push origin main
           fi
