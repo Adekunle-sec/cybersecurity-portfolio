@@ -16,7 +16,7 @@ The synchronization workflow executes daily via GitHub Actions, recording threat
 
 ---
 
-### Latest Operational Snapshot (`2026-12-02`)
+### Latest Operational Snapshot (`2026-12-03`)
 
 - **Global Threat Level:** `ELEVATED`
 - **Active Campaign Focus:** Identity-based credential stuffing, SaaS OAuth token hijacking, Session fixation on web portals
@@ -31,6 +31,7 @@ The synchronization workflow executes daily via GitHub Actions, recording threat
 
 | Date | Threat Level | MTTD | MTTR | Sample CVE Tracking |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-03` | **ELEVATED** | `14.2m` | `32.5m` | CVE-2020-10189, CVE-2019-8394 |
 | `2026-12-02` | **ELEVATED** | `14.2m` | `32.5m` | CVE-2020-10189, CVE-2019-8394 |
 | `2026-11-30` | **ELEVATED** | `14.2m` | `32.5m` | CVE-2020-10189, CVE-2019-8394 |
 
