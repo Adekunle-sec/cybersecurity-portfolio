@@ -223,5 +223,50 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-06",
+    "timestamp_utc": "2026-12-06T01:45:23.120424+00:00",
+    "analyst": "Adekunle Olanrewaju",
+    "verified_email": "tayour.ola@gmail.com",
+    "soc_metrics": {
+      "monitored_endpoints": 64,
+      "edr_agent_health_pct": 98.4,
+      "mean_time_to_detect_minutes": 14.2,
+      "mean_time_to_respond_minutes": 32.5,
+      "simulated_adversary_coverage": "MITRE ATT&CK Enterprise Matrix v14"
+    },
+    "cti_pulse": {
+      "threat_level": "ELEVATED",
+      "active_campaign_focus": [
+        "Identity-based credential stuffing",
+        "SaaS OAuth token hijacking",
+        "Session fixation on web portals"
+      ],
+      "cisa_kev_total": 1814,
+      "latest_exploited_cves": [
+        {
+          "cveID": "CVE-2020-10189",
+          "vendorProject": "Zoho",
+          "product": "ManageEngine",
+          "vulnerabilityName": "Zoho ManageEngine Desktop Central File Upload Vulnerability",
+          "dateAdded": "2021-11-03"
+        },
+        {
+          "cveID": "CVE-2019-8394",
+          "vendorProject": "Zoho",
+          "product": "ManageEngine",
+          "vulnerabilityName": "Zoho ManageEngine ServiceDesk Plus (SDP) File Upload Vulnerability",
+          "dateAdded": "2021-11-03"
+        },
+        {
+          "cveID": "CVE-2020-29583",
+          "vendorProject": "Zyxel",
+          "product": "Multiple Products",
+          "vulnerabilityName": "Zyxel Multiple Products Use of Hard-Coded Credentials Vulnerability",
+          "dateAdded": "2021-11-03"
+        }
+      ]
+    }
   }
 ]
