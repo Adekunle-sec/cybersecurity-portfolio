@@ -19,7 +19,7 @@
 
 ## 📋 Executive Summary
 
-This repository documents a formal production security assessment of a proposed cloud-hosted **Student Login Portal** for **Halisans Technologies**. The portal enables students to register, securely authenticate, and view their own personal academic profiles over public networks. 
+This repository documents a formal production security assessment of a proposed cloud-hosted **Student Login Portal**. The portal enables students to register, securely authenticate, and view their own personal academic profiles over public networks. 
 
 The security assessment utilizes **OWASP Threat Dragon v2.6.2** to formulate an architectural Data Flow Diagram (DFD Level-1), systematically decompose attack surfaces using the **STRIDE** methodology, establish a quantitative risk register (CVSS 3.1 & 25-scale risk matrix), cross-map controls directly to **ISO/IEC 27001:2022 Annex A** and **NIST SP 800-53 Rev 5**, and deliver an actionable risk treatment plan.
 
