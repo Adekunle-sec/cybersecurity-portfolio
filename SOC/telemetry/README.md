@@ -20,7 +20,7 @@ The synchronization workflow executes daily via GitHub Actions, recording threat
 
 - **Global Threat Level:** `ELEVATED`
 - **Active Campaign Focus:** Identity-based credential stuffing, SaaS OAuth token hijacking, Session fixation on web portals
-- **CISA KEV Total Tracked:** `1814`
+- **CISA KEV Total Tracked:** `1815`
 - **EDR Fleet Health:** `98.4%`
 - **Mean Time to Detect (MTTD):** `14.2 mins`
 - **Mean Time to Respond (MTTR):** `32.5 mins`
