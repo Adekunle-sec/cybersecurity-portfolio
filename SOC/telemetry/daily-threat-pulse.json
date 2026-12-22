@@ -946,7 +946,7 @@
   },
   {
     "date": "2026-12-22",
-    "timestamp_utc": "2026-12-22T02:11:34.825840+00:00",
+    "timestamp_utc": "2026-12-22T20:32:15.997640+00:00",
     "analyst": "Adekunle Olanrewaju",
     "verified_email": "tayour.ola@gmail.com",
     "soc_metrics": {
@@ -963,7 +963,7 @@
         "SaaS OAuth token hijacking",
         "Session fixation on web portals"
       ],
-      "cisa_kev_total": 1861,
+      "cisa_kev_total": 1863,
       "latest_exploited_cves": [
         {
           "cveID": "CVE-2020-10189",
